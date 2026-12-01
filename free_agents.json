@@ -161,11 +161,11 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "PIT",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -187,12 +187,12 @@
   "old_team": "SD",
   "rank": 23,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "SD",
   "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "total_m": 45.0,
+  "signed_date": "2026-11-29",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Jake Bauers",
@@ -335,7 +335,7 @@
   "years": null,
   "total_m": null,
   "signed_date": "2026-11-27",
-  "notes": "Reported, not yet official"
+  "notes": ""
  },
  {
   "name": "Brandon Lowe",
@@ -356,12 +356,12 @@
   "old_team": "PHI",
   "rank": 15,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "NYY",
+  "years": 3,
+  "total_m": 45.0,
+  "signed_date": "2026-11-29",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Gleyber Torres",
@@ -369,12 +369,12 @@
   "old_team": "DET",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "PHI",
+  "years": 1,
+  "total_m": 12.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Jeff McNeil",
@@ -395,12 +395,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
+  "signed": true,
+  "new_team": "ATH",
+  "years": 1,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Adam Frazier",
@@ -434,12 +434,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "MIA",
+  "years": 1,
+  "total_m": 3.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Gavin Lux",
@@ -564,11 +564,11 @@
   "old_team": "PHI",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "MIN",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -759,11 +759,11 @@
   "old_team": "ATL",
   "rank": 37,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "ATL",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-28",
   "notes": ""
  },
  {
@@ -1123,12 +1123,12 @@
   "old_team": "TOR/HOU",
   "rank": 34,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "PHI",
+  "years": 1,
+  "total_m": 12.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Jake Meyers",
@@ -1162,12 +1162,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "KC",
+  "years": 1,
+  "total_m": 4.5,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "TJ Friedl",
@@ -1188,11 +1188,11 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "TEX",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -1240,12 +1240,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "NYM",
   "years": null,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-28",
+  "notes": "Minor league deal; Reported, not yet official"
  },
  {
   "name": "Matt Vierling",
@@ -1266,12 +1266,12 @@
   "old_team": "CHC",
   "rank": 4,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": "Declined QO"
+  "signed": true,
+  "new_team": "SD",
+  "years": 5,
+  "total_m": 110.0,
+  "signed_date": "2026-11-29",
+  "notes": "Declined QO; Reported, not yet official"
  },
  {
   "name": "Mike Tauchman",
@@ -1318,11 +1318,11 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "TEX",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -1565,12 +1565,12 @@
   "old_team": "CHC",
   "rank": 47,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "TB",
+  "years": 1,
+  "total_m": 13.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Nick Pivetta",
@@ -1591,11 +1591,11 @@
   "old_team": "TB",
   "rank": 19,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "CWS",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -1643,11 +1643,11 @@
   "old_team": "ATL",
   "rank": 14,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "ATL",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-28",
   "notes": ""
  },
  {
@@ -1682,12 +1682,12 @@
   "old_team": "CHC",
   "rank": 16,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "LAD",
+  "years": 2,
+  "total_m": 34.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Michael King",
@@ -1695,12 +1695,12 @@
   "old_team": "SD",
   "rank": 6,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "SD",
+  "years": 4,
+  "total_m": 108.0,
+  "signed_date": "2026-11-29",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Dustin May",
@@ -1786,12 +1786,12 @@
   "old_team": "CHC",
   "rank": 21,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "TEX",
+  "years": 3,
+  "total_m": 51.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Foster Griffin",
@@ -1890,12 +1890,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "TB",
+  "years": 1,
+  "total_m": 4.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Michael Lorenzen",
@@ -1955,11 +1955,11 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "STL",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -1981,12 +1981,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "PIT",
   "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "total_m": 1.75,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Max Scherzer",
@@ -2046,12 +2046,12 @@
   "old_team": "TOR",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "SD",
   "years": null,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-29",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Zack Littell",
@@ -2059,12 +2059,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "TB",
   "years": null,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-30",
+  "notes": "Minor league deal; Reported, not yet official"
  },
  {
   "name": "Luis Garcia",
@@ -2150,12 +2150,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "CIN",
+  "years": 1,
+  "total_m": 5.0,
+  "signed_date": "2026-11-28",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Lance McCullers Jr.",
@@ -2228,12 +2228,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "WSH",
   "years": null,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-30",
+  "notes": "Minor league deal; Reported, not yet official"
  },
  {
   "name": "Miles Mikolas",
@@ -2298,7 +2298,7 @@
   "years": null,
   "total_m": null,
   "signed_date": "2026-11-27",
-  "notes": "Reported, not yet official"
+  "notes": ""
  },
  {
   "name": "Adrian Morejon",
@@ -2306,11 +2306,11 @@
   "old_team": "SD",
   "rank": 8,
   "big_name": true,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "TOR",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-29",
   "notes": "Declined QO"
  },
  {
@@ -2332,12 +2332,12 @@
   "old_team": "HOU",
   "rank": 42,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "MIN",
+  "years": 1,
+  "total_m": 7.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Tyler Alexander",
@@ -2371,11 +2371,11 @@
   "old_team": "LAD",
   "rank": 27,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "NYM",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -2397,11 +2397,11 @@
   "old_team": "HOU",
   "rank": 32,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "SD",
   "years": null,
   "total_m": null,
-  "signed_date": null,
+  "signed_date": "2026-11-30",
   "notes": ""
  },
  {
@@ -2566,12 +2566,12 @@
   "old_team": "NYY",
   "rank": 41,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "NYY",
+  "years": 2,
+  "total_m": 12.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Taylor Clarke",
@@ -2618,12 +2618,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "CIN",
   "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "total_m": 1.5,
+  "signed_date": "2026-11-29",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Hoby Milner",
@@ -2670,12 +2670,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "CIN",
+  "years": 1,
+  "total_m": 1.25,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Caleb Thielbar",
@@ -2696,12 +2696,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "SF",
+  "years": 1,
+  "total_m": 9.0,
+  "signed_date": "2026-11-30",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "José Suarez",
@@ -2748,12 +2748,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
-  "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed": true,
+  "new_team": "CIN",
+  "years": 1,
+  "total_m": 2.6,
+  "signed_date": "2026-11-29",
+  "notes": "Reported, not yet official"
  },
  {
   "name": "Caleb Ferguson",
@@ -3242,12 +3242,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
-  "years": null,
+  "signed": true,
+  "new_team": "DET",
+  "years": 2,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-30",
+  "notes": "Minor league deal; Reported, not yet official"
  },
  {
   "name": "Drew Smith",
@@ -3450,12 +3450,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "MIN",
   "years": null,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-30",
+  "notes": "Minor league deal; Reported, not yet official"
  },
  {
   "name": "Tommy Kahnle",
@@ -3632,12 +3632,12 @@
   "old_team": "",
   "rank": null,
   "big_name": false,
-  "signed": false,
-  "new_team": "",
+  "signed": true,
+  "new_team": "LAD",
   "years": null,
   "total_m": null,
-  "signed_date": null,
-  "notes": ""
+  "signed_date": "2026-11-30",
+  "notes": "Minor league deal; Reported, not yet official"
  },
  {
   "name": "Darwinzon Hernández",
