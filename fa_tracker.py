@@ -295,7 +295,8 @@ if __name__ == "__main__":
                 import streamlit as st
                 st.cache_data.clear()
             for name in ("fa_tracker", "live_dashboard", "contracts", "rosters",
-                         "news_contracts", "payroll_history", "trades", "streamlit_app"):
+                         "news_contracts", "payroll_history", "trades", "branding",
+                         "streamlit_app"):
                 if name in sys.modules:
                     importlib.reload(sys.modules[name])
             shared["code_stamp"] = stamp

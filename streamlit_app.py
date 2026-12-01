@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 import streamlit as st
 
+import branding
 import contracts
 import live_dashboard as ld
 import rosters
@@ -733,6 +734,7 @@ def rosters_tab():
 
 def render():
     st.set_page_config(page_title="MLB Free Agency Tracker", page_icon="⚾", layout="wide")
+    branding.top_bar()
     ld.ensure_checker(POLL_MINUTES, news=True)
 
     with st.sidebar:
