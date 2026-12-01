@@ -26,6 +26,7 @@ python fa_tracker.py live
 ```
 
 It opens http://localhost:8000 in your browser.
+Or go to https://mlb-free-agency-signings.streamlit.app/
 
 - Checks **MLB's official transactions** feed for free agent signings.
 - Checks the **MLB Trade Rumors** news feed for *reported* deals, including team and contract terms. These deals are tagged REPORTED until MLB makes them official. Rumors ("interest", "talks", "nearing a deal") are ignored.
