@@ -35,10 +35,38 @@ NOT_A_DEAL = re.compile(
 FOREIGN = re.compile(r"\b(KBO|NPB|CPBL|LG Twins|Yomiuri|Hanshin|BayStars|Japan|Korea)\b", re.I)
 MINORS = re.compile(r"minor[s -]league|minors contract|minors deal", re.I)
 
-MONEY = r"\$([\d.]+)\s*(MM|M|million|K)\b"
+MONEY = r"\$([\d.]+)\s*(M{1,3}|million|K)\b"     # some stories typo "$108MMM"
 NUMBER = (r"(\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
           r"thirteen|fourteen|fifteen)")
 YEARS_WORD = NUMBER + r"-year"
+
+# How stories word the player's own deal (see parse_contract)
+LEAD = 1000                  # characters at the top that describe the deal itself
+SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z])")
+OTHER_DEAL = re.compile(     # sentences about a prediction, an old deal, a condition...
+    r"\b(predict\w*|project(?:s|ed|ing|ions?)|forecast\w*|qualifying offer|opted out|"
+    r"last (?:winter|offseason|november|december|january|february|march)|previous\w*|a year ago|payroll|luxury tax|"
+    rf"for (?:the )?{contracts.PAYROLL_YEAR - 1}|if he (?:makes|cracks|reaches))\b", re.I)
+EXTRAS = re.compile(         # money on top of the guarantee: "$7.5MM club option"
+    r"\$[\d.]+\s*(?:M{1,3}|million|K)\b\s+"
+    r"(?:more\b|(?:in\s+)?(?:(?!plus\b|and\b|with\b)[\w-]+\s+){0,3}?(?:option|buyout|bonus|bonuses|incentives)\b)", re.I)
+SUM = r"\$(?P<sum>[\d.]+)\s*(?P<unit>M{1,3}|million|K)\b"
+DEAL = r"(?:contract|deal|extension|pact|agreement)"
+DEAL_YEARS = re.compile(     # "two-year, $12MM", "one-year major league contract"
+    r"\b" + YEARS_WORD + r"(?:,?\s+\$|,?\s+(?:[\w-]+\s+){0,3}?" + DEAL + r"\b)", re.I)
+DEAL_TOTALS = [re.compile(p, re.I) for p in (
+    r"\b" + YEARS_WORD + r"[^$.;]{0,40}?" + SUM,            # "six-year, $46.5MM"
+    SUM + r"\s+(?:in\s+)?guarantee",                        # "$95MM in guaranteed money"
+    r"\bguarantee[sd]?\s+(?:him\s+)?" + SUM,                # "guaranteed $51MM", "guarantee him $55MM"
+    r"\b" + DEAL + r"(?:\s+is)?\s+(?:worth|for)\s+" + SUM,  # "France's deal is worth $45MM"
+    r"\b(?:it|deal)(?:'s|’s| is)\s+(?:reportedly\s+)?worth\s+" + SUM,   # "It's worth $60MM"
+    r"\bguarantee\s+(?:at|of)\s+" + SUM,                    # "has the total guarantee at $3MM"
+    SUM + r"\s+over\s+" + NUMBER + r"\s+years",             # "$17MM over two years"
+    SUM + r"\s+" + DEAL + r"\b",                            # "It's a $5MM agreement"
+)]
+OVER_YEARS = re.compile(r"\bover\s+" + NUMBER + r"\s+years", re.I)
+# one season's pay: the total only when the deal isn't known to be longer
+DEAL_SALARY = re.compile(r"\b(?:will|set to)\s+(?:earn|make)\s+" + SUM, re.I)
 
 
 def _amount(num, unit):
@@ -109,20 +137,26 @@ def parse_contract(text, kind):
             amount = _amount(m.group(1), m.group(2))
             out.update(years=1, total_m=amount, by_year={contracts.PAYROLL_YEAR: amount})
         return out
-    # The player's own deal is described up top; later paragraphs compare it to
-    # other players' contracts, so only the opening is read.
-    lead = text[:1500]
-    m = re.search(YEARS_WORD + r"\s+(?:contract|deal|extension|pact)", lead, re.I)
-    if m:                                                                 # "eight-year contract extension"
-        out["years"] = _years(m.group(1))
-    m = re.search(MONEY + r"\s+(?:in\s+)?guarantee", lead, re.I)         # "$95MM in guaranteed money"
-    if m:
-        out["total_m"] = _amount(m.group(1), m.group(2))
-    else:
-        m = re.search(YEARS_WORD + r"[^$.]{0,40}?" + MONEY, lead, re.I)   # "six-year, $46.5MM"
-        if m:
-            out["total_m"] = _amount(m.group(2), m.group(3))
-            out["years"] = out["years"] or _years(m.group(1))
+    # The player's own deal comes first; later sentences compare it with his old
+    # deals and other players'. So read the opening one sentence at a time, skip
+    # sentences about something else, and keep the first years and total found.
+    if kind == "signing" and MINORS.search(text[:400]):
+        return out            # minor-league deal: any figures belong to other contracts
+    salary = None
+    for sentence in SENTENCE_END.split(text[:LEAD]):
+        if OTHER_DEAL.search(sentence):
+            continue
+        sentence = EXTRAS.sub(" ", sentence)
+        if out["years"] is None and (m := DEAL_YEARS.search(sentence) or OVER_YEARS.search(sentence)):
+            out["years"] = _years(m.group(1))
+        salary = salary or DEAL_SALARY.search(sentence)
+        if out["total_m"] is None:
+            found = [m for p in DEAL_TOTALS if (m := p.search(sentence))]
+            if found:
+                m = min(found, key=lambda m: m.start("sum"))
+                out["total_m"] = _amount(m["sum"], m["unit"])
+    if out["total_m"] is None and salary and out["years"] in (None, 1):
+        out["total_m"] = _amount(salary["sum"], salary["unit"])
     out["by_year"] = salary_breakdown(text[:2000])
     return out
 
